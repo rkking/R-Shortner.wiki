@@ -10,8 +10,11 @@
 5. Now find the lines:
 
 define('MYSQL_USER', 'root');
+
 define('MYSQL_PASS', 'password');
+
 define('MYSQL_DB', 'rshortner');
+
 define('MYSQL_HOST', 'localhost');
 
 replace root with your database username. It is given by your hosting provider. 
