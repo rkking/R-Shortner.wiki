@@ -5,7 +5,7 @@ By default it is assumed that rewrite is disabled in in your php engine. however
 
 define('REWRITE', false);
 
--Now replace the false by true.
+- Now replace the false by true.
 
 Now, after shortening you will get urls like: 
 
